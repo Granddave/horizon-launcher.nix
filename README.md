@@ -1,6 +1,6 @@
 # Horizon launcher nix package
 
-Nix flake for the [Horizon launcher](https://github.com/ludovic111/horizon).
+Nix flake for the [Horizon launcher](https://gitlab.com/horizon-rust/horizon).
 
 Run with
 
