@@ -19,6 +19,7 @@ let
       libxcb
       libxkbcommon
       stdenv.cc.cc.lib
+      udev
     ];
 
     installPhase = ''
