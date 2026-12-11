@@ -34,20 +34,21 @@ pkgs.buildFHSEnv {
   pname = "horizon-launcher";
   inherit version;
 
-  targetPkgs = pkgs: with pkgs; [
-    alsa-lib
-    alsa-plugins
-    jdk25
-    libX11
-    libXcursor
-    libXi
-    libXrandr
-    libxcb
-    libxkbcommon
-    systemdLibs
-    vulkan-loader
-    wayland
-  ];
+  targetPkgs =
+    pkgs: with pkgs; [
+      alsa-lib
+      alsa-plugins
+      jdk25
+      libX11
+      libXcursor
+      libXi
+      libXrandr
+      libxcb
+      libxkbcommon
+      systemdLibs
+      vulkan-loader
+      wayland
+    ];
   # Root-owned ancestors appear as UID 65534 in Bubblewrap's user namespace.
   # Horizon rejects those for control sockets, so expose the runtime directory
   # directly under the user-owned FHS root. Keep its existing desktop sockets.
