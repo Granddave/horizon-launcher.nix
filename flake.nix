@@ -30,7 +30,7 @@
             text = ''
               # GitLab has the source; the download page tracks published launcher binaries.
               download_page=$(curl --fail --silent --show-error --location https://playhorizon.dev/download)
-              linux_download='href="https://dl\.playhorizon\.dev/launcher%40([0-9][0-9A-Za-z.+-]*)/horizon-launcher-linux-x86_64\.tar\.gz"'
+              linux_download='href="https://github.com/horizon-rust/horizon/releases/download/launcher%40([0-9][0-9A-Za-z.+-]*)/horizon-launcher-linux-x86_64\.tar\.gz"'
               if [[ ! $download_page =~ $linux_download ]]; then
                 echo "Could not find the Linux launcher on Horizon's download page." >&2
                 exit 1
