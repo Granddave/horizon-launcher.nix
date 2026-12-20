@@ -2,14 +2,14 @@
   pkgs ? import <nixpkgs> { },
 }:
 let
-  version = "0.2.109";
+  version = "0.2.111";
   launcher = pkgs.stdenv.mkDerivation {
     pname = "horizon-launcher-unwrapped";
     inherit version;
 
     src = pkgs.fetchurl {
       url = "https://github.com/horizon-rust/horizon/releases/download/launcher%40${version}/horizon-launcher-linux-x86_64.tar.gz";
-      sha256 = "sha256-3vH+vY8aMPEI2BrjIbm2h9SXEVBInMm0q4//QxfYsUU=";
+      sha256 = "sha256-h9hGuApIF+aFSCNNfMGUS4j78foRxyQ+svtbmY7TmyE=";
     };
     sourceRoot = ".";
 
