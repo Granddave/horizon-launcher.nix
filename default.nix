@@ -2,14 +2,14 @@
   pkgs ? import <nixpkgs> { },
 }:
 let
-  version = "0.2.111";
+  version = "0.2.158";
   launcher = pkgs.stdenv.mkDerivation {
     pname = "horizon-launcher-unwrapped";
     inherit version;
 
     src = pkgs.fetchurl {
       url = "https://github.com/horizon-rust/horizon/releases/download/launcher%40${version}/horizon-launcher-linux-x86_64.tar.gz";
-      sha256 = "sha256-h9hGuApIF+aFSCNNfMGUS4j78foRxyQ+svtbmY7TmyE=";
+      sha256 = "sha256-zS9FOA/v5vpN1N4QmU+i4PipTwUXJIxhRhpLe8BM+jQ=";
     };
     sourceRoot = ".";
 
@@ -37,15 +37,30 @@ pkgs.buildFHSEnv {
   targetPkgs =
     pkgs: with pkgs; [
       alsa-lib
+      alsa-lib.dev
       alsa-plugins
+      dbus
+      gcc
+      glibc.dev
       jdk25
+      libGL
       libX11
       libXcursor
+      libXext
+      libXfixes
       libXi
       libXrandr
+      libXxf86vm
+      libdecor
+      libdrm
+      libpulseaudio
       libxcb
       libxkbcommon
+      libz
+      pipewire
+      pkg-config
       systemdLibs
+      systemdLibs.dev
       vulkan-loader
       wayland
     ];
